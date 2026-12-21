@@ -45,11 +45,52 @@ Please contact me with your CV/Resume if interested!
 
 ### Employment and Education
 
-* 2019 - Present: Assistant Professor at [Department of Electronic Engineering](http://electronic.hanyang.ac.kr/en/index.php){target="blank"}, Hanyang University, Seoul, South Korea.
+* 2024 - Present: Associate Professor at [Department of Electronic Engineering](http://electronic.hanyang.ac.kr/en/index.php){target="blank"}, Hanyang University, Seoul, South Korea.
+* 2019 - 2024: Assistant Professor at [Department of Electronic Engineering](http://electronic.hanyang.ac.kr/en/index.php){target="blank"}, Hanyang University, Seoul, South Korea.
 * 2015 - 2019: Research Staff Member at [IBM TJ Watson Research Center](http://www.research.ibm.com/labs/watson/index.shtml){target="blank"}, Yorktown Heights, NY, US.
 * 2010 - 2015: Ph.D. at [Electrical and Computer Engineering](https://ece.illinois.edu){target="blank"}, University of Illinois at Urbana-Champaign (Advisor: [Prof. Rob A. Rutenbar](https://www.rutenbar.pitt.edu/){target="blank"})
 * 2008 - 2010: M.S. at [Electrical and Computer Engineering](http://ee.snu.ac.kr/en){target="blank"}, Seoul National University (Advisor: [Prof. Wonyong Sung](https://scholar.google.co.kr/citations?user=1IfNFz4AAAAJ&hl=en){target="blank"})
 * 2002 - 2008: B.S. at [Electrical Engineering](http://ee.snu.ac.kr/en){target="blank"}, Seoul National University
+
+\ 
+
+### Professional Service
+
+**Area Chair / Senior Program Committee**
+
+* International Conference on Machine Learning (ICML): Area Chair, 2027
+* International Conference on Learning Representations (ICLR): Area Chair, 2027
+* International Symposium on Computer Architecture (ISCA): Area Chair (ML for Architecture and Architecture for ML), 2027
+* ACL Rolling Review (ARR): Area Chair, 2026 (ACL 2026, EMNLP 2026)
+* AAAI Conference on Artificial Intelligence: Senior Program Committee, 2027
+
+**Track Chair**
+
+* Design Automation Conference (DAC): Research Track Chair, AI2-I AI/ML Algorithms (2026, 2027); ML and AI Architectures (2021); Co-Chair, In-memory and Near-memory Computing (2022)
+* Design, Automation and Test in Europe (DATE): Track Chair, Power-efficient and Sustainable Computing (2021); Co-Chair (2020)
+
+**Program Committee**
+
+* IEEE International Symposium on High-Performance Computer Architecture (HPCA): 2026, 2027
+* IEEE/ACM International Symposium on Microarchitecture (MICRO): 2025
+* Asia and South Pacific Design Automation Conference (ASP-DAC): 2027
+* Design Automation Conference (DAC): 2018, 2019, 2020, 2024, 2025
+* Design, Automation and Test in Europe (DATE): 2018, 2019
+
+**Organizing Committee and Session Chair**
+
+* ASP-DAC 2024 Organizing Committee
+* Session Chair: DAC 2022, DAC 2026, ISCAS 2021, ASP-DAC 2024, ICEIC 2024
+
+**Technical Committee**
+
+* IEEE Signal Processing Society, Applied Signal Processing Systems (ASPS) TC: 2021 - Present
+* IEEE Signal Processing Society, Design and Implementation of Signal Processing Systems (DISPS) TC: 2017 - 2020
+
+**Reviewer**
+
+* Conferences: NeurIPS (2019 - 2025, Outstanding Reviewer Award 2021), ICML (2020 - 2026), ICLR (2022 - 2026), COLM (2026), ICCV (2025), ECCV (2026), AAAI (2025), IJCAI (2020), ICASSP (2019 - 2025), AICAS (2019, 2022), ISVLSI (2020), SiPS (2018, 2019)
+* Journals: IEEE TPAMI, IEEE TC, IEEE TVLSI, JMLR, IJCV, IEEE Micro, IEEE JETCAS, IEEE TSP, ACM JETC, Springer JSPS, Springer CSSP
 
 \ 
 
@@ -78,15 +119,4 @@ Please contact me with your CV/Resume if interested!
 <!-- [Jungwook's Google Scholar page](https://scholar.google.com/citations?hl=en&user=YPT98zwAAAAJ&view_op=list_works&sortby=pubdate){target="blank"} -->
 [Jungwook's Google Scholar page](https://scholar.google.com/citations?hl=en&user=YPT98zwAAAAJ&view_op=list_works){target="blank"}  
 
-\ 
-
-<!-- ### News
-I am recruiting highly motivated graduate students (PhD programs) with strong research interests in the following topics:
-
-* Compute-efficient deep learning training and inference algorithms (Quantization and Pruning)
-* High performance and low power neural processor architecture design and implementation
-* Deep learning performance analysis and dataflow/data-reuse optimization software
-* Robust deep learning algorithms for in-memory computing (ReRAM and PCRAM)
-
-Full tuition (+ stipend) support is available for students who apply for the MS-PhD integrated program.
-Please contact me with your CV/Resume if interested! -->
+\
