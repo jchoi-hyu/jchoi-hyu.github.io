@@ -32,10 +32,9 @@ choij@hanyang.ac.kr
 ### News
 I am recruiting highly motivated graduate students (MS/PhD programs) with strong research interests in the following topics:
 
-* Compute-efficient deep learning training and inference algorithms (Quantization and Pruning)
-* High performance and low power neural processor architecture design and implementation
-* Deep learning performance analysis and dataflow/data-reuse optimization software
-* Robust deep learning algorithms for in-memory computing (ReRAM and PCRAM)
+* **Efficient AI Algorithms**: Low-bit quantization and quantization-aware training (e.g., FP4/microscaling formats) for LLMs and reasoning models, KV cache compression for long-context and video understanding, mixture-of-experts (MoE) compression, and efficient on-device embodied AI and agents
+* **AI Systems Software**: LLM inference and serving optimization (KV cache management, MoE serving), compilers and low-level optimization APIs for AI accelerators, and communication-efficient distributed training
+* **AI Hardware**: Processing-in-memory and near-memory (PIM/PNM, CXL) architectures for long-context LLM inference, in-storage acceleration, and neural processor (NPU) architecture
 
 ** Full tuition (+ stipend) support is available for students who apply for the MS-PhD integrated program. **
 
