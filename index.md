@@ -79,7 +79,7 @@ Please contact me with your CV/Resume if interested!
 
 **Organizing Committee and Session Chair**
 
-* ASP-DAC 2024 Organizing Committee
+* ASP-DAC 2024: Publication Co-Chair
 * Session Chair: DAC 2022, DAC 2026, ISCAS 2021, ASP-DAC 2024, ICEIC 2024
 
 **Technical Committee**
