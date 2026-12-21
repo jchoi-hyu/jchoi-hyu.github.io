@@ -58,6 +58,47 @@ Please contact me with your CV/Resume if interested!
 
 #### Conferences
 
+##### Machine Learning and AI
+
+* **International Conference on Machine Learning (ICML)**
+    * Area Chair: 2027
+    * Reviewer: 2020 - 2026
+* **International Conference on Learning Representations (ICLR)**
+    * Area Chair: 2027
+    * Reviewer: 2022 - 2026
+* **Conference on Neural Information Processing Systems (NeurIPS)**
+    * Reviewer: 2019 - 2025 (Outstanding Reviewer Award, 2021)
+* **AAAI Conference on Artificial Intelligence (AAAI)**
+    * Senior Program Committee: 2027
+    * Reviewer: 2025
+* **International Joint Conference on Artificial Intelligence (IJCAI)**
+    * Reviewer: 2020
+
+##### Natural Language Processing
+
+* **ACL Rolling Review (ARR)**
+    * Area Chair: 2026 (ACL 2026, EMNLP 2026)
+* **Conference on Language Modeling (COLM)**
+    * Reviewer: 2026
+
+##### Computer Vision
+
+* **IEEE/CVF International Conference on Computer Vision (ICCV)**
+    * Reviewer: 2025
+* **European Conference on Computer Vision (ECCV)**
+    * Reviewer: 2026
+
+##### Computer Architecture
+
+* **International Symposium on Computer Architecture (ISCA)**
+    * Area Chair (ML for Architecture and Architecture for ML): 2027
+* **IEEE International Symposium on High-Performance Computer Architecture (HPCA)**
+    * Program Committee: 2026, 2027
+* **IEEE/ACM International Symposium on Microarchitecture (MICRO)**
+    * Program Committee: 2025
+
+##### Design Automation and Systems
+
 * **Design Automation Conference (DAC)**
     * Research Technical Program Subcommittee Chair (AI2-I AI/ML Algorithms): 2026, 2027
     * Track Chair (ML and AI Architectures): 2021
@@ -72,33 +113,9 @@ Please contact me with your CV/Resume if interested!
     * Publication Co-Chair: 2024
     * Session Chair: 2024
     * Technical Program Committee: 2027
-* **International Symposium on Computer Architecture (ISCA)**
-    * Area Chair (ML for Architecture and Architecture for ML): 2027
-* **IEEE International Symposium on High-Performance Computer Architecture (HPCA)**
-    * Program Committee: 2026, 2027
-* **IEEE/ACM International Symposium on Microarchitecture (MICRO)**
-    * Program Committee: 2025
-* **International Conference on Machine Learning (ICML)**
-    * Area Chair: 2027
-    * Reviewer: 2020 - 2026
-* **International Conference on Learning Representations (ICLR)**
-    * Area Chair: 2027
-    * Reviewer: 2022 - 2026
-* **Conference on Neural Information Processing Systems (NeurIPS)**
-    * Reviewer: 2019 - 2025 (Outstanding Reviewer Award, 2021)
-* **ACL Rolling Review (ARR)**
-    * Area Chair: 2026 (ACL 2026, EMNLP 2026)
-* **AAAI Conference on Artificial Intelligence (AAAI)**
-    * Senior Program Committee: 2027
-    * Reviewer: 2025
-* **Conference on Language Modeling (COLM)**
-    * Reviewer: 2026
-* **IEEE/CVF International Conference on Computer Vision (ICCV)**
-    * Reviewer: 2025
-* **European Conference on Computer Vision (ECCV)**
-    * Reviewer: 2026
-* **International Joint Conference on Artificial Intelligence (IJCAI)**
-    * Reviewer: 2020
+
+##### Circuits and Signal Processing
+
 * **IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)**
     * Reviewer: 2019 - 2025
 * **IEEE International Symposium on Circuits and Systems (ISCAS)**
