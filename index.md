@@ -56,41 +56,80 @@ Please contact me with your CV/Resume if interested!
 
 ### Professional Service
 
-**Area Chair / Senior Program Committee**
+#### Conferences
 
-* International Conference on Machine Learning (ICML): Area Chair, 2027
-* International Conference on Learning Representations (ICLR): Area Chair, 2027
-* International Symposium on Computer Architecture (ISCA): Area Chair (ML for Architecture and Architecture for ML), 2027
-* ACL Rolling Review (ARR): Area Chair, 2026 (ACL 2026, EMNLP 2026)
-* AAAI Conference on Artificial Intelligence: Senior Program Committee, 2027
+* **Design Automation Conference (DAC)**
+    * Research Technical Program Subcommittee Chair (AI2-I AI/ML Algorithms): 2026, 2027
+    * Track Chair (ML and AI Architectures): 2021
+    * Track Co-Chair (In-memory and Near-memory Computing): 2022
+    * Technical Program Committee: 2018, 2019, 2020, 2024, 2025
+    * Session Chair: 2022, 2026
+* **Design, Automation and Test in Europe (DATE)**
+    * Track Chair (Power-efficient and Sustainable Computing): 2021
+    * Track Co-Chair (Power-efficient and Sustainable Computing): 2020
+    * Technical Program Committee: 2018, 2019
+* **Asia and South Pacific Design Automation Conference (ASP-DAC)**
+    * Publication Co-Chair: 2024
+    * Session Chair: 2024
+    * Technical Program Committee: 2027
+* **International Symposium on Computer Architecture (ISCA)**
+    * Area Chair (ML for Architecture and Architecture for ML): 2027
+* **IEEE International Symposium on High-Performance Computer Architecture (HPCA)**
+    * Program Committee: 2026, 2027
+* **IEEE/ACM International Symposium on Microarchitecture (MICRO)**
+    * Program Committee: 2025
+* **International Conference on Machine Learning (ICML)**
+    * Area Chair: 2027
+    * Reviewer: 2020 - 2026
+* **International Conference on Learning Representations (ICLR)**
+    * Area Chair: 2027
+    * Reviewer: 2022 - 2026
+* **Conference on Neural Information Processing Systems (NeurIPS)**
+    * Reviewer: 2019 - 2025 (Outstanding Reviewer Award, 2021)
+* **ACL Rolling Review (ARR)**
+    * Area Chair: 2026 (ACL 2026, EMNLP 2026)
+* **AAAI Conference on Artificial Intelligence (AAAI)**
+    * Senior Program Committee: 2027
+    * Reviewer: 2025
+* **Conference on Language Modeling (COLM)**
+    * Reviewer: 2026
+* **IEEE/CVF International Conference on Computer Vision (ICCV)**
+    * Reviewer: 2025
+* **European Conference on Computer Vision (ECCV)**
+    * Reviewer: 2026
+* **International Joint Conference on Artificial Intelligence (IJCAI)**
+    * Reviewer: 2020
+* **IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)**
+    * Reviewer: 2019 - 2025
+* **IEEE International Symposium on Circuits and Systems (ISCAS)**
+    * Session Chair: 2021
+* **IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS)**
+    * Reviewer: 2019, 2022
+* **IEEE Workshop on Signal Processing Systems (SiPS)**
+    * Reviewer: 2018, 2019
+* **IEEE Computer Society Annual Symposium on VLSI (ISVLSI)**
+    * Reviewer: 2020
+* **International Conference on Electronics, Information, and Communication (ICEIC)**
+    * Session Chair: 2024
 
-**Track Chair**
+#### Journals
 
-* Design Automation Conference (DAC): Research Technical Program Subcommittee Chair, AI2-I AI/ML Algorithms (2026, 2027); Track Chair, ML and AI Architectures (2021); Co-Chair, In-memory and Near-memory Computing (2022)
-* Design, Automation and Test in Europe (DATE): Track Chair, Power-efficient and Sustainable Computing (2021); Co-Chair (2020)
+* **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**: Reviewer, 2018, 2020, 2021
+* **IEEE Transactions on Computers (TC)**: Reviewer, 2019, 2021, 2022, 2024
+* **IEEE Transactions on Very Large Scale Integration Systems (TVLSI)**: Reviewer, 2016, 2017, 2019, 2020
+* **Journal of Machine Learning Research (JMLR)**: Reviewer, 2021, 2022
+* **International Journal of Computer Vision (IJCV)**: Reviewer, 2019
+* **IEEE Micro**: Reviewer, 2019
+* **IEEE Journal on Emerging and Selected Topics in Circuits and Systems (JETCAS)**: Reviewer, 2019
+* **IEEE Transactions on Signal Processing (TSP)**: Reviewer, 2016
+* **ACM Journal on Emerging Technologies in Computing Systems (JETC)**: Reviewer, 2016
+* **Springer Journal of Signal Processing Systems (JSPS)**: Reviewer, 2020
+* **Springer Circuits, Systems, and Signal Processing (CSSP)**: Reviewer, 2016
 
-**Program Committee**
+#### Technical Committees
 
-* IEEE International Symposium on High-Performance Computer Architecture (HPCA): 2026, 2027
-* IEEE/ACM International Symposium on Microarchitecture (MICRO): 2025
-* Asia and South Pacific Design Automation Conference (ASP-DAC): 2027
-* Design Automation Conference (DAC): 2018, 2019, 2020, 2024, 2025
-* Design, Automation and Test in Europe (DATE): 2018, 2019
-
-**Organizing Committee and Session Chair**
-
-* ASP-DAC 2024: Publication Co-Chair
-* Session Chair: DAC 2022, DAC 2026, ISCAS 2021, ASP-DAC 2024, ICEIC 2024
-
-**Technical Committee**
-
-* IEEE Signal Processing Society, Applied Signal Processing Systems (ASPS) TC: 2021 - Present
-* IEEE Signal Processing Society, Design and Implementation of Signal Processing Systems (DISPS) TC: 2017 - 2020
-
-**Reviewer**
-
-* Conferences: NeurIPS (2019 - 2025, Outstanding Reviewer Award 2021), ICML (2020 - 2026), ICLR (2022 - 2026), COLM (2026), ICCV (2025), ECCV (2026), AAAI (2025), IJCAI (2020), ICASSP (2019 - 2025), AICAS (2019, 2022), ISVLSI (2020), SiPS (2018, 2019)
-* Journals: IEEE TPAMI, IEEE TC, IEEE TVLSI, JMLR, IJCV, IEEE Micro, IEEE JETCAS, IEEE TSP, ACM JETC, Springer JSPS, Springer CSSP
+* **IEEE Signal Processing Society, Applied Signal Processing Systems (ASPS)**: Member, 2021 - Present
+* **IEEE Signal Processing Society, Design and Implementation of Signal Processing Systems (DISPS)**: Member, 2017 - 2020
 
 \ 
 
